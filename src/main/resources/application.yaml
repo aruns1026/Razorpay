@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Razorpay
+razorpay:
+  api:
+    key: rzp_test_S4wCMwm3OWvLsu
+    secret: vpuZf3ixb8Saf1FusfB0OR6Q
+server:
+  port: 8088
